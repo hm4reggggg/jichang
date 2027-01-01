@@ -9,7 +9,7 @@
 > 
 > 其实只要你的电脑能正常翻墙，就能轻松打破这个僵局。以下是一篇最通俗易懂的图文解决方案：
 > 
-> 👉 **[点击查看：2026 苹果手机免 Shadowrocket 翻墙攻略](https://airforceone.top/clash_allow_lan.html)**
+> 👉 **[点击查看：2027 苹果手机免 Shadowrocket 翻墙攻略](https://airforceone.top/clash_allow_lan.html)**
 
 > 💡 **以下都是本人自用机场，目前用了有 4 年了，总体还算不错。**：
 
